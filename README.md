@@ -94,16 +94,6 @@ I'm passionate about turning data into decisions. I come from software developme
 
 </details>
 
----
-
-## 📊 Mis estadísticas / My stats
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Crnari&show_icons=true&hide_border=true&theme=default)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Crnari&layout=compact&hide_border=true&theme=default)
-
 </div>
 
 ---
