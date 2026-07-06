@@ -56,7 +56,7 @@ Me apasiona convertir datos en decisiones. Vengo del desarrollo de software, per
 
 <h4 align="center">📌 Proyectos destacados</h4>
 
-- **[Indicadores Tecnoparque](https://github.com/Crnari/indicadores-tecnoparque)** — Análisis y visualización de indicadores. *(ajusta el link y la descripción)*
+- **[Indicadores Tecnoparque](https://github.com/Crnari/indicadores-tecnoparque)** — Análisis y visualización de indicadores.
 - **[Telecom X](https://github.com/Crnari/TelecomX.git)** — Análisis de churn de clientes con Python y sus librerías de datos.
 - **[Alura Store](https://github.com/Crnari/Alura-Store.git)** — Reto de análisis de datos para apoyar decisiones de negocio.
 
@@ -116,7 +116,7 @@ I'm passionate about turning data into decisions. I come from software developme
 
 <h4 align="center">📌 Featured projects</h4>
 
-- **[Indicadores Tecnoparque](https://github.com/Crnari/indicadores-tecnoparque)** — Indicator analysis and visualization. *(adjust the link and description)*
+- **[Indicadores Tecnoparque](https://github.com/Crnari/indicadores-tecnoparque)** — Indicator analysis and visualization.
 - **[Telecom X](https://github.com/Crnari/TelecomX.git)** — Customer churn analysis with Python and its data libraries.
 - **[Alura Store](https://github.com/Crnari/Alura-Store.git)** — Data analysis challenge to support business decisions.
 
