@@ -1,23 +1,35 @@
-<h1 align="center">Hola, soy Cristian Cruz 👋</h1>
+# Hola, soy Cristian Cruz 👋
 
-<p align="center">🇪🇸 <b>Español</b> · 🇬🇧 <b>English</b> — despliega tu idioma preferido abajo / expand your preferred language below</p>
+🇪🇸 **Español** · 🇬🇧 **English** — despliega tu idioma preferido abajo / expand your preferred language below
 
 <details open>
 <summary><b>🇪🇸 Español</b></summary>
 
-<br>
+### Tecnólogo en Análisis y Desarrollo de Software · Aspirante a Analista de Datos
 
-<h3 align="center">Tecnólogo en Análisis y Desarrollo de Software · Aspirante a Analista de Datos</h3>
+Me apasiona convertir datos en decisiones. Vengo del desarrollo de software, pero mi camino apunta al **análisis de datos**, donde combino **Python** y **SQL** para encontrar las historias que se esconden detrás de los números.
 
-<p align="center">
-Me apasiona convertir datos en decisiones. Vengo del desarrollo de software, pero mi camino apunta al <b>análisis de datos</b>, donde combino <b>Python</b> y <b>SQL</b> para encontrar las historias que se esconden detrás de los números.
-</p>
+---
 
-<h4 align="center">🛠️ Con qué trabajo</h4>
+## 📌 Proyectos destacados
 
-<p align="center"><b>Mi terreno favorito — Análisis de datos</b></p>
+### 📊 [Telecom X — Análisis de churn](https://github.com/Crnari/TelecomX)
 
-<div align="center">
+Análisis completo de cancelación de clientes: ETL, análisis exploratorio y visualización para identificar qué segmentos se van y por qué. El resultado son insights orientados a estrategias de retención, no solo gráficos.
+
+`Python` `Pandas` `NumPy` `Matplotlib` `Seaborn`
+
+### 📈 [Indicadores TecnoParque — Sistema de gestión de KPIs](https://github.com/Crnari/indicadores-tecnoparque)
+
+Sistema web desarrollado durante mi etapa productiva en TecnoParque SENA. Reemplaza la consolidación manual en hojas de cálculo: los datos se registran una vez y el cálculo de cumplimiento, el estado de cada indicador y los comparativos contra meta se generan automáticamente. Trabajé en los módulos de autenticación, registro de usuarios e indicadores de TecnoParque dentro de un equipo de dos personas.
+
+`React` `TypeScript` `NestJS` `MySQL` `TypeORM` `JWT`
+
+---
+
+## 🛠️ Con qué trabajo
+
+**Mi terreno favorito — Análisis de datos**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
@@ -26,112 +38,66 @@ Me apasiona convertir datos en decisiones. Vengo del desarrollo de software, per
 ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square&logo=python&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-</div>
+**También me defiendo en desarrollo**
 
-<p align="center"><b>También me defiendo en desarrollo</b></p>
-
-<div align="center">
-
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
-</div>
-
-<p align="center"><b>Aprendiendo ahora mismo</b></p>
-
-<div align="center">
+**Aprendiendo ahora mismo**
 
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 
-</div>
+---
 
-<h4 align="center">🚀 En qué ando</h4>
+## 🚀 En qué ando
 
-- 📊 **Telecom X** — Análisis de *churn* (fuga de clientes): exploro los datos para entender por qué se van los clientes y qué se podría hacer para retenerlos.
-- ⚽ **FootStats** *(próximamente)* — Proyecto personal de análisis de datos enfocado en resultados y estadísticas históricas de partidos de fútbol internacional.
-- 📚 Profundizando en **Power BI** para llevar mis análisis a dashboards y visualizaciones más potentes.
-
-<h4 align="center">📌 Proyectos destacados</h4>
-
-- **[Indicadores Tecnoparque](https://github.com/Crnari/indicadores-tecnoparque)** — Análisis y visualización de indicadores.
-- **[Telecom X](https://github.com/Crnari/TelecomX.git)** — Análisis de churn de clientes con Python y sus librerías de datos.
-- **[Alura Store](https://github.com/Crnari/Alura-Store.git)** — Reto de análisis de datos para apoyar decisiones de negocio.
+- 📚 Profundizando en **Power BI** para llevar mis análisis a dashboards más potentes.
+- 🤖 **Telecom X — Parte 2** *(en desarrollo)*: extender el análisis de churn con un modelo de Machine Learning que prediga la cancelación de clientes.
+- 🎓 Certificado Profesional de Análisis de Datos de **Google** y **Python para Data Science** en curso.
 
 </details>
 
 <details>
 <summary><b>🇬🇧 English</b></summary>
 
-<br>
+### Software Analysis & Development Technologist · Aspiring Junior Data Analyst
 
-<h3 align="center">Software Analysis & Development Technologist · Aspiring Junior Data Analyst</h3>
+I'm passionate about turning data into decisions. I come from software development, but my path points toward **data analysis**, where I combine **Python** and **SQL** to uncover the stories hidden behind the numbers.
 
-<p align="center">
-I'm passionate about turning data into decisions. I come from software development, but my path points toward <b>data analysis</b>, where I combine <b>Python</b> and <b>SQL</b> to uncover the stories hidden behind the numbers.
-</p>
+---
 
-<h4 align="center">🛠️ What I work with</h4>
+## 📌 Featured projects
 
-<p align="center"><b>My favorite ground — Data analysis</b></p>
+### 📊 [Telecom X — Churn analysis](https://github.com/Crnari/TelecomX)
 
-<div align="center">
+End-to-end customer churn analysis: ETL, exploratory analysis and visualization to identify which segments leave and why. The output is retention-oriented insight, not just charts.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square&logo=python&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+`Python` `Pandas` `NumPy` `Matplotlib` `Seaborn`
 
-</div>
+### 📈 [Indicadores TecnoParque — KPI management system](https://github.com/Crnari/indicadores-tecnoparque)
 
-<p align="center"><b>I also hold my own in development</b></p>
+Web system built during my internship at TecnoParque SENA. It replaces manual spreadsheet consolidation: data is entered once, and compliance calculation, indicator status and target comparisons are generated automatically. I worked on the authentication, user registration and TecnoParque indicator modules within a two-person team.
 
-<div align="center">
+`React` `TypeScript` `NestJS` `MySQL` `TypeORM` `JWT`
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+---
 
-</div>
+## 🚀 What I'm up to
 
-<p align="center"><b>Currently learning</b></p>
-
-<div align="center">
-
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-
-</div>
-
-<h4 align="center">🚀 What I'm up to</h4>
-
-- 📊 **Telecom X** — Customer *churn* analysis: I explore the data to understand why customers leave and what could be done to retain them.
-- ⚽ **FootStats** *(coming soon)* — Personal data analysis project focused on results and historical statistics of international football matches.
-- 📚 Diving deeper into **Power BI** to turn my analyses into dashboards and more powerful visualizations.
-
-<h4 align="center">📌 Featured projects</h4>
-
-- **[Indicadores Tecnoparque](https://github.com/Crnari/indicadores-tecnoparque)** — Indicator analysis and visualization.
-- **[Telecom X](https://github.com/Crnari/TelecomX.git)** — Customer churn analysis with Python and its data libraries.
-- **[Alura Store](https://github.com/Crnari/Alura-Store.git)** — Data analysis challenge to support business decisions.
+- 📚 Diving deeper into **Power BI** to turn my analyses into more powerful dashboards.
+- 🤖 **Telecom X — Part 2** *(in progress)*: extending the churn analysis with a Machine Learning model to predict customer cancellation.
+- 🎓 Currently taking **Google's Data Analytics** certificate and **Python for Data Science**.
 
 </details>
 
 ---
 
-<h2 align="center">📫 Contacto / Contact</h2>
+## 📫 Contacto / Contact
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/cristian-cruz-n">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cristian-cruz-n)
 
-<p align="center">
-<sub>💡 Siempre abierto a aprender, colaborar y crecer en el mundo de los datos. · Always open to learning, collaborating and growing in the data world.</sub>
-</p>
+💡 Siempre abierto a aprender, colaborar y crecer en el mundo de los datos. · Always open to learning, collaborating and growing in the data world.
