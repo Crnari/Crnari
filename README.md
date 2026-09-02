@@ -5,7 +5,7 @@
 <details open>
 <summary><b>🇪🇸 Español</b></summary>
 
-### Tecnólogo en Análisis y Desarrollo de Software · Aspirante a Analista de Datos
+### Analista de Datos
 
 Me apasiona convertir datos en decisiones. Vengo del desarrollo de software, pero mi camino apunta al **análisis de datos**, donde combino **Python** y **SQL** para encontrar las historias que se esconden detrás de los números.
 
