@@ -1,30 +1,30 @@
 # Cristian Cruz
 
-[🇪🇸 Español](https://github.com/Crnari) · 🇬🇧 English
+🇪🇸 Español · [🇬🇧 English](https://github.com/Crnari/Crnari/blob/main/README.en.md)
 
-**Data Analyst · on the path to ML/AI**<br>
+**Data Analyst · en camino hacia ML/IA**<br>
 Python · SQL · Excel · Power BI<br>
-📍 Bogotá, Colombia · English B2
+📍 Bogotá, Colombia · Inglés B2
 
-Software Development Technologist (SENA). I come from web development and now focus on data: cleaning, analyzing and visualizing information so teams can make better decisions. My next step is taking that analysis into machine learning models and reproducible pipelines.
+Tecnólogo en Análisis y Desarrollo de Software (SENA). Vengo del desarrollo web y hoy me enfoco en datos: limpiar, analizar y visualizar información para que un equipo pueda tomar mejores decisiones. Mi siguiente paso es llevar esos análisis a modelos de machine learning y pipelines reproducibles.
 
 ---
 
-## Featured projects
+## Proyectos destacados
 
-| Project | What I did | Tools |
+| Proyecto | Qué hice | Herramientas |
 |---|---|---|
-| [**TelecomX: churn analysis**](https://github.com/Crnari/TelecomX) | ETL, exploratory analysis and visualization to find the patterns behind customer cancellations, with retention recommendations. | Python, Pandas, NumPy, Matplotlib, Seaborn |
-| [**Pivot Table Case Studies**](https://github.com/Crnari/Pivot_table-case_studies) | Ten analysis cases on ~198k rows: calculated fields, grouping, slicers and charts, with every figure verified against the raw data. | Excel |
-| [**Indicadores TecnoParque**](https://github.com/Crnari/indicadores-tecnoparque) | KPI management web app built during my internship at TecnoParque SENA. It automates the KPI calculations and compliance tracking that used to be done in spreadsheets. | React, TypeScript, NestJS, MySQL, TypeORM |
-| [**Alura Store**](https://github.com/Crnari/Alura-Store) | Sales and performance comparison of four stores, with data cleaning, metrics and a final report to support decision-making. | Python, Pandas, Matplotlib |
+| [**TelecomX: análisis de churn**](https://github.com/Crnari/TelecomX) | ETL, análisis exploratorio y visualización para encontrar los patrones que llevan a los clientes a cancelar, con recomendaciones de retención. | Python, Pandas, NumPy, Matplotlib, Seaborn |
+| [**Pivot Table Case Studies**](https://github.com/Crnari/Pivot_table-case_studies) | Diez casos de análisis sobre ~198k filas: campos calculados, agrupaciones, segmentadores y gráficos, con cada cifra verificada contra los datos crudos. | Excel |
+| [**Indicadores TecnoParque**](https://github.com/Crnari/indicadores-tecnoparque) | Sistema web de KPIs desarrollado en mi práctica en TecnoParque SENA. Automatiza el cálculo de indicadores y el seguimiento de cumplimiento que antes se hacía en hojas de cálculo. | React, TypeScript, NestJS, MySQL, TypeORM |
+| [**Alura Store**](https://github.com/Crnari/Alura-Store) | Comparación de ventas y desempeño de cuatro tiendas con limpieza, métricas e informe final para la toma de decisiones. | Python, Pandas, Matplotlib |
 
-## Experience
+## Experiencia
 
-- **Internship, TecnoParque SENA** (6 months): co-developed the KPI management system, from the database to the dashboards.
-- **30X Makers Hackathon** (Nov 2026): *smart-lukas* project for Belo's agentic banking challenge. I was in charge of data visualization and analysis, and integrated an MCP server, a Telegram bot and an LLM API.
+- **Práctica, TecnoParque SENA** (6 meses): codesarrollo del sistema de gestión de indicadores, desde la base de datos hasta los dashboards.
+- **Hackatón 30X Makers** (nov 2026): proyecto *smart-lukas* para el reto de banca agéntica de Belo. Estuve a cargo de la visualización y el análisis de datos, e integré un servidor MCP, un bot de Telegram y la API de un LLM.
 
-## Tools
+## Herramientas
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
@@ -37,12 +37,12 @@ Software Development Technologist (SENA). I come from web development and now fo
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 
-## What I'm working on
+## En qué estoy trabajando
 
-- 📊 A **Power BI** dashboard built on real data.
-- 🤖 **TelecomX Part 2**: a machine learning model to predict churn, with a cleaning pipeline and a FastAPI endpoint.
-- 🏦 **Quejas Financieras Colombia**: an end-to-end project using open data from Colombia's Financial Superintendence (Excel → SQL → Power BI → Python → ML).
+- 📊 Un dashboard en **Power BI** con datos reales.
+- 🤖 **TelecomX Parte 2**: modelo de machine learning para predecir el churn, con pipeline de limpieza y una API en FastAPI.
+- 🏦 **Quejas Financieras Colombia**: proyecto de punta a punta con datos abiertos de la Superintendencia Financiera (Excel → SQL → Power BI → Python → ML).
 
-## Contact
+## Contacto
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-cristian--cruz--n-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cristian-cruz-n)
